@@ -1,0 +1,35 @@
+.student-container{
+    height: 100vh;
+    width: 100vw;
+    box-sizing: border-box;
+    background-color: steelblue;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.student-data{
+    height: auto;
+    width: 900px;
+    border-radius: 30px;
+    background-color: rgb(190, 216, 249);
+    padding: 50px;
+}
+.student-data h1{
+    text-align: center;
+    text-transform: capitalize;
+}
+table{
+    border:1px solid black;
+    width: 100%;
+    text-align: center;
+    text-transform: capitalize;
+}
+th{
+    padding: 10px;
+    background-color: blue;
+    color: white;
+}
+td{
+    padding: 10px;
+    background-color: rgb(245, 231, 231);
+}
