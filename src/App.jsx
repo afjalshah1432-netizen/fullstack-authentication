@@ -6,6 +6,7 @@ import Register from "./pages/Register"
 import Dash from "./pages/Dash"
 import ErrorPage from "./pages/ErrorPage"
 import Student from "./pages/Student"
+import Home from "./pages/Home"
 
 
 
@@ -15,6 +16,7 @@ function App() {
     <>
      <Navbar/>
      <Routes>
+      <Route path="/" element={<Home/>}/>
       <Route path="/login" element={<Login/>}/>
       <Route path="/register" element={<Register/>}/>
       <Route path="/portal" element={<Portal/>}/>
