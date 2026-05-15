@@ -1,8 +1,9 @@
 import  { useState } from 'react'
 import axios from "axios"
-import { Link, Navigate } from 'react-router-dom';
-import "../styles/login.css"
+import { Link, useNavigate } from 'react-router-dom';
+import "../styles/login.css";
 function Login() {
+    const navigate=useNavigate();
     const[user,setUser]=useState({
         email:"",
         password:""
@@ -19,13 +20,12 @@ function Login() {
             localStorage.setItem("role",res.data.user.role);
             if(res.data.user.role==="student"){
               localStorage.setItem("token",res.data.token);
-              <Navigate to="/portal"></Navigate>
+              navigate("/portal")
               window.location.reload();
             }
             else if(res.data.user.role==="admin"){
-              <Navigate to="/dash"></Navigate>
+              navigate("/dash")
               console.log(res.data.user.role);
-              window.location.reload();
             } 
 
         }
